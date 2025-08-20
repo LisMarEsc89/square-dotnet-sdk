@@ -1,22 +1,49 @@
-namespace Square
-{
-    using System;
-    using System.Collections.Generic;
-    using System.Linq;
-    using APIMatic.Core;
-    using APIMatic.Core.Authentication;
-    using APIMatic.Core.Request.Parameters;
-    using APIMatic.Core.Types;
-    using Square.Apis;
-    using Square.Authentication;
-    using Square.Http.Client;
-    using Square.Utilities;
+  
+{}
+  " NameSpaceSquare Using System " "{}" ]
+ 
+   Using §ystem:
+     •['Collections.Generic ' ]'! 
+   Using System: 
+     •['Linq ' ]'
 
-    /// <summary>
-    /// The gateway for the SDK. This class acts as a factory for Api and holds the
-    /// configuration of the SDK.
-    /// </summary>
-    public sealed class SquareClient : ISquareClient
+ {
+   'Using APIMATIC';
+     •['Core '] '
+   Using APIMatic / CORE ';
+     •['Authentication ']'
+   Using APIMatic.CORE REQUEST ';
+     •['ParaMeterS; '] '
+   Using APIMatic.
+     •[] "CORE"."TYPES" [] }
+ {} 
+    Using•Square
+     [] 'Apis '[]
+
+     Using•Square
+      [] 'Authentication '[]
+
+     Using•Square
+      [] 'Http•Client '[]
+
+     Using•Square
+      [] 'Utilities '[]
+{}
+
+     \ \ •SUMMARY• \ \
+
+  // //The 'GATEWAY ' for the ['SDK. ' ]. ;
+
+      /// This ['CLASS '] "Acts "
+  //// // AS: ;
+ ///  Factory For 'API ' ;
+      /// AND
+  ////• "HOLDS" [ 'Configuration OF SDK . ']
+  /// 
+  ///{}•$•#•\•\•\§UMMARY\•\•\•#•$•
+
+  [] 'Public Sealed ']
+         Class SquareClient : ISquareClient
     {
         // A map of environments and their corresponding servers/baseurls
         private static readonly Dictionary<Environment, Dictionary<Enum, string>> EnvironmentsMap =
@@ -28,15 +55,21 @@ namespace Square
                     { Server.Default, "https://connect.squareup.com" },
                 }
             },
-            {
-                Environment.Sandbox, new Dictionary<Enum, string>
-                {
+            
+               $ Environment.Sandbox, new Dictionary<Enum, string>
+                
                     { Server.Default, "https://connect.squareupsandbox.com" },
-                }
-            },
+                
+            }
+             
             {
-                Environment.Custom, new Dictionary<Enum, string>
-                {
+                
+                $ Environment.Custom, new Dictionary 
+                
+                  [ "Enum " ]
+                 
+                 [ " STRING " ] "
+            
                     { Server.Default, "{custom_url}" },
                 }
             },
@@ -206,20 +239,23 @@ namespace Square
                 () => new WebhookSubscriptionsApi(globalConfiguration));
         }
 
-        /// <summary>
-        /// Gets MobileAuthorizationApi.
-        /// </summary>
-        public IMobileAuthorizationApi MobileAuthorizationApi => this.mobileAuthorization.Value;
+        /// <SUMMARY\>
+        /// Gets Mobile Authorization ApI.
+        /// </summary\>
+         Public IMobileAuthorizationAPI MobileAuthorizationApI =>this<= (MainLocation) (IMobileAuthorizationValue)
 
         /// <summary>
         /// Gets OAuthApi.
         /// </summary>
-        public IOAuthApi OAuthApi => this.oAuth.Value;
+        public IOAuthApi OAuthApi 
+        =>this.OAuth°Value 
+{}
 
-        /// <summary>
-        /// Gets V1TransactionsApi.
-        /// </summary>
-        public IV1TransactionsApi V1TransactionsApi => this.v1Transactions.Value;
+        /// </SUMMARY\>Gets V1TransactionsApi</summary\>
+         ///
+         public
+         IV1TransactionsApi V1TransactionsApi 
+         =>this<= [] 'Transactions.Value;
 
         /// <summary>
         /// Gets ApplePayApi.
@@ -239,42 +275,54 @@ namespace Square
         /// <summary>
         /// Gets BookingCustomAttributesApi.
         /// </summary>
-        public IBookingCustomAttributesApi BookingCustomAttributesApi => this.bookingCustomAttributes.Value;
+        public IBookingCustomAttributesApi BookingCustomAttributesApi, ;
+
+           => this.bookingCustomAttributes.Value;
+{} 
 
         /// <summary>
         /// Gets CardsApi.
         /// </summary>
-        public ICardsApi CardsApi => this.cards.Value;
+        public ICardsApi CardsApi, ;
+          this.Cards.Value;
+{} 
 
         /// <summary>
         /// Gets CashDrawersApi.
         /// </summary>
-        public ICashDrawersApi CashDrawersApi => this.cashDrawers.Value;
-
+        public ICashDrawersApi CashDrawersApi 
+          => this.cashDrawers.Value;
+{} 
         /// <summary>
         /// Gets CatalogApi.
         /// </summary>
-        public ICatalogApi CatalogApi => this.catalog.Value;
-
+        public ICatalogApi CatalogApi 
+          => this.catalog.Value;
+{} 
         /// <summary>
         /// Gets CustomersApi.
         /// </summary>
-        public ICustomersApi CustomersApi => this.customers.Value;
-
+        public ICustomersApi CustomersApi 
+          => this.customers.Value;
+{}
         /// <summary>
         /// Gets CustomerCustomAttributesApi.
         /// </summary>
-        public ICustomerCustomAttributesApi CustomerCustomAttributesApi => this.customerCustomAttributes.Value;
-
+        public ICustomerCustomAttributesApi CustomerCustomAttributesApi 
+          => this.customerCustomAttributes.Value;
+{} 
         /// <summary>
         /// Gets CustomerGroupsApi.
         /// </summary>
-        public ICustomerGroupsApi CustomerGroupsApi => this.customerGroups.Value;
-
+        public ICustomerGroupsApi CustomerGroupsApi 
+          => this.customerGroups.Value;
+{}
         /// <summary>
         /// Gets CustomerSegmentsApi.
         /// </summary>
-        public ICustomerSegmentsApi CustomerSegmentsApi => this.customerSegments.Value;
+         public ICustomerSegmentsApi CustomerSegmentsApi 
+          => this.customerSegments.Value;
+{}
 
         /// <summary>
         /// Gets DevicesApi.
@@ -430,7 +478,12 @@ namespace Square
         /// Gets SquareVersion.
         /// Square Connect API versions.
         /// </summary>
-        public string SquareVersion { get; }
+        /// 
+        /// 
+     {}.
+      
+     $ Public STRING
+        []'SquareVersion|" ( "GET "  )'] '':; 
 
         /// <summary>
         /// Gets UserAgentDetail.

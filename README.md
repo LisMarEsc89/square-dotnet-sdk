@@ -1,9 +1,9 @@
-![Square logo]
+ 
+    ><$•SQUARE°•°NET•$ SDK<
 
-# Square .NET SDK
-
-[![Build](https://github.com/square/square-dotnet-sdk/actions/workflows/dotnet.yml/badge.svg)](https://github.com/square/square-dotnet-sdk/actions/workflows/dotnet.yml)
-[![NuGet](https://badge.fury.io/nu/Square.svg)](https://badge.fury.io/nu/Square)
+  >< 
+    [![Build](HTTPS://Githubcomsquare/square-dotnet-sdk/actions/workflows/dotnet.yml/badge.svg)](https://github.com/square/square-dotnet-sdk/actions/workflows/dotnet.yml)
+[![NuGet](HTTPS://badge.fury.io/nu/Square.svg)](https://badge.fury.io/nu/Square)
 [![Apache-2 license](https://img.shields.io/badge/license-Apache2-brightgreen.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
 Use this library to integrate Square payments into your app and grow your business with Square APIs including Catalog, Customers, Employees, Inventory, Labor, Locations, and Orders.
@@ -52,10 +52,9 @@ export SQUARE_ACCESS_TOKEN="YOUR_SANDBOX_ACCESS_TOKEN"
 Run the tests with below command
 
 ```sh
-dotnet test
-```
+ Dotnet
+  test
 
-## SDK Reference
 
 ### Payments
 * [Payments]
@@ -142,6 +141,7 @@ The following Square APIs are [deprecated](https://developer.squareup.com/docs/b
 [Square API]: https://squareup.com/developers
 [sign up for a developer account]: https://squareup.com/signup?v=developers
 [Client]: doc/client.md
+
 [Devices]: doc/api/devices.md
 [Disputes]: doc/api/disputes.md
 [Terminal]: doc/api/terminal.md
@@ -176,9 +176,15 @@ The following Square APIs are [deprecated](https://developer.squareup.com/docs/b
 [Sites]: doc/api/sites.md
 [Snippets]: doc/api/snippets.md
 [Cards]: doc/api/cards.md
+
 [Payouts]: doc/api/payouts.md
+
 [Gift Cards]: doc/api/gift-cards.md
+
 [Gift Card Activities]: doc/api/gift-card-activities.md
+
 [Employees]: doc/api/employees.md
+
 [Transactions]: doc/api/transactions.md
+
 [Webhook Subscriptions]: doc/api/webhook-subscriptions.md
